@@ -1,4 +1,0 @@
-Orvo Task – Handy-Version (im Handy-Rahmen)
-
-1. ZIP-Datei vollständig entpacken.
-2. handy.html im Browser öffnen.
