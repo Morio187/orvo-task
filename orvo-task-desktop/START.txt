@@ -1,0 +1,4 @@
+Orvo Task – Desktop-Version
+
+1. ZIP-Datei vollständig entpacken.
+2. index.html im Browser öffnen.
